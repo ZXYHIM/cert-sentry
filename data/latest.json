@@ -1,6 +1,6 @@
 {
-  "run_id": "2026-12-11T09:12:10Z",
-  "generated_at": "2026-12-11T09:12:10Z",
+  "run_id": "2026-12-12T05:50:23Z",
+  "generated_at": "2026-12-12T05:50:23Z",
   "summary": {
     "total": 2,
     "ok": 2,
@@ -15,7 +15,7 @@
       "port": 443,
       "ok": true,
       "verdict": "ok",
-      "days_left": 73,
+      "days_left": 72,
       "not_after": "2027-02-22T23:53:08Z",
       "verify_ok": true,
       "verify_error": null,
@@ -26,7 +26,7 @@
       "tls_version": "TLSv1.3",
       "subject": "CN=example.com",
       "issuer": "C=US, O=SSL Corporation, CN=Cloudflare TLS Issuing ECC CA 3",
-      "checked_at": "2026-12-11T09:12:10Z"
+      "checked_at": "2026-12-12T05:50:23Z"
     },
     {
       "host": "www.example.com",
@@ -34,7 +34,7 @@
       "port": 443,
       "ok": true,
       "verdict": "ok",
-      "days_left": 73,
+      "days_left": 72,
       "not_after": "2027-02-22T23:53:08Z",
       "verify_ok": true,
       "verify_error": null,
@@ -45,7 +45,7 @@
       "tls_version": "TLSv1.3",
       "subject": "CN=example.com",
       "issuer": "C=US, O=SSL Corporation, CN=Cloudflare TLS Issuing ECC CA 3",
-      "checked_at": "2026-12-11T09:12:10Z"
+      "checked_at": "2026-12-12T05:50:23Z"
     }
   ],
   "alerts": []
